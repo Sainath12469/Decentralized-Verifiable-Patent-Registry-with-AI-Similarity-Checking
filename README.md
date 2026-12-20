@@ -1,0 +1,1 @@
+# Decentralized-Verifiable-Patent-Registry-with-AI-Similarity-Checking
