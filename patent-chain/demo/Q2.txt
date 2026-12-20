@@ -1,0 +1,11 @@
+TITLE
+Foldable solar panel formed from photovoltaic segments joined by flexible hinges
+
+ABSTRACT
+A portable solar panel for hiking and emergency situations has photovoltaic segments connected with flexible hinges, so the panel folds into a compact pack and unfolds into a large sunlight collecting surface.
+
+DESCRIPTION
+The solar panel comprises several rectangular photovoltaic segments, flexible fabric hinges between neighbouring segments, and a waterproof rear support layer. The hinges let the segments fold in a zigzag manner into a compact pack that fits in a rucksack. When unfolded, the segments lie in a single plane and produce electricity from sunlight. A junction box gathers the current and gives a USB output for charging phones. The rear layer protects the cells from abrasion. A kickstand may be attached.
+
+CLAIMS
+1. A foldable solar panel comprising a plurality of photovoltaic segments, flexible hinges connecting neighbouring segments, and a waterproof rear support layer, wherein the segments fold in a zigzag manner into a compact pack. 2. The panel of claim 1 wherein the hinges are made of fabric. 3. The panel of claim 1 further comprising a junction box with a USB output. 4. The panel of claim 1 further comprising a kickstand.

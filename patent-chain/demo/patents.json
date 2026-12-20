@@ -1,0 +1,124 @@
+[
+  {
+    "key": "P1",
+    "applicantEmail": "alice@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-10T09:00:00Z",
+    "role": "Case I older patent (wireless charging coil)",
+    "title": "Inductive wireless charging coil with adaptive alignment",
+    "abstract": "A wireless charging system for portable electronic devices uses a planar inductive coil and an alignment sensor that adjusts the transmitting coil position to maximise power transfer efficiency.",
+    "description": "The charging pad contains a planar transmitting coil, a magnetic alignment sensor, and a controller. The sensor detects the position of the receiving coil in the device. The controller moves the transmitting coil through a small actuator until the coupling between the two coils is maximised. Power is then transferred by magnetic induction to charge the battery of the portable device. The system reduces energy loss caused by misalignment of the coils.",
+    "claims": "1. A wireless charging system comprising a planar transmitting coil, a magnetic alignment sensor, and a controller configured to move the transmitting coil to maximise inductive coupling with a receiving coil. 2. The system of claim 1 wherein the alignment sensor detects the position of the receiving coil. 3. The system of claim 1 wherein the controller drives an actuator to move the transmitting coil. 4. The system of claim 1 wherein power is transferred by magnetic induction to charge a battery of a portable device."
+  },
+  {
+    "key": "P2",
+    "applicantEmail": "bob@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-12T09:00:00Z",
+    "role": "Case I later patent (variant of P1)",
+    "title": "Adaptive coil positioning for inductive wireless power transfer",
+    "abstract": "A wireless power transfer pad for portable devices uses a planar induction coil and a magnetic position sensor so that the transmitting coil is moved to improve coupling and increase charging efficiency.",
+    "description": "The charging pad comprises a planar transmitting coil, a magnetic position sensor and a control unit. The sensor determines where the receiving coil of the portable device sits. The control unit moves the transmitting coil with a small actuator until the coupling between the coils is at its maximum. Energy is then transferred by magnetic induction to charge the battery of the device, which reduces losses due to coil misalignment. A temperature sensor may also be included.",
+    "claims": "1. A wireless power transfer system comprising a planar transmitting coil, a magnetic position sensor, and a control unit configured to move the transmitting coil to maximise inductive coupling with a receiving coil. 2. The system of claim 1 wherein the position sensor detects the location of the receiving coil. 3. The system of claim 1 wherein the control unit drives an actuator to move the transmitting coil. 4. The system of claim 1 further comprising a temperature sensor."
+  },
+  {
+    "key": "P3",
+    "applicantEmail": "alice@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-11T09:00:00Z",
+    "role": "Unrelated (water filter), normal path",
+    "title": "Gravity-fed ceramic water filter with silver-coated candle",
+    "abstract": "A household water purification vessel uses a ceramic filter candle coated with silver to remove bacteria and sediment from drinking water without electricity.",
+    "description": "Untreated water is poured into an upper chamber made of food grade plastic. Gravity pulls the water through a porous ceramic candle impregnated with colloidal silver. Sediment is retained on the candle surface while bacteria are inactivated by the silver. Clean water collects in the lower chamber and is dispensed through a tap. The candle can be cleaned by brushing under running water.",
+    "claims": "1. A water purification vessel comprising an upper chamber, a porous ceramic candle coated with silver, and a lower collection chamber with a tap, wherein water flows through the candle under gravity. 2. The vessel of claim 1 wherein the candle is cleanable by brushing. 3. The vessel of claim 1 wherein the chambers are made of food grade plastic."
+  },
+  {
+    "key": "P1B",
+    "applicantEmail": "alice@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-10T09:00:00Z",
+    "role": "Case I outcome B older patent (smart irrigation controller)",
+    "title": "Soil moisture based smart irrigation controller with rain forecast input",
+    "abstract": "An irrigation controller for gardens and farms uses a buried soil moisture probe and a rain forecast input to open a solenoid valve only when the soil is dry and no rain is expected, which saves water.",
+    "description": "The irrigation controller comprises a soil moisture probe, a rain forecast module, a solenoid valve and a microcontroller. The probe measures the moisture content of the soil near plant roots. The microcontroller compares the moisture content with a stored dryness threshold and queries the rain forecast module. When the soil is dry and no rain is predicted, the microcontroller opens the solenoid valve so that sprinkler pipes deliver irrigation to the crop. The valve closes when the moisture content reaches a target level. This arrangement reduces wasted irrigation and keeps crops healthy.",
+    "claims": "1. An irrigation controller comprising a soil moisture probe, a rain forecast module, a solenoid valve, and a microcontroller configured to open the solenoid valve when the soil moisture content is below a threshold and no rain is forecast. 2. The controller of claim 1 wherein the probe measures the moisture content of soil near plant roots. 3. The controller of claim 1 wherein the microcontroller closes the solenoid valve when the moisture content reaches a target level. 4. The controller of claim 1 wherein sprinkler pipes deliver irrigation after the valve opens."
+  },
+  {
+    "key": "P2B",
+    "applicantEmail": "bob@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-12T09:00:00Z",
+    "role": "Case I outcome B later patent (variant of P1B)",
+    "title": "Weather aware automatic watering unit using soil moisture sensing",
+    "abstract": "An automatic watering unit for farms and gardens employs an underground soil moisture probe together with a rain prediction input so that a solenoid valve is opened only when the soil is dry and rainfall is not expected, which saves water.",
+    "description": "The watering unit comprises a soil moisture probe, a rain prediction module, a solenoid valve and a microcontroller. The probe measures the moisture content of the soil close to plant roots. The microcontroller compares the moisture content with a stored dryness threshold and asks the rain prediction module for a forecast. If the soil is dry and no rain is predicted, the microcontroller opens the solenoid valve so that sprinkler pipes deliver irrigation to the crop. The valve is closed when the moisture content reaches a target level, reducing wasted irrigation. A flow meter may also be included.",
+    "claims": "1. An automatic watering unit comprising a soil moisture probe, a rain prediction module, a solenoid valve, and a microcontroller configured to open the solenoid valve when the soil moisture content is below a threshold and no rain is predicted. 2. The unit of claim 1 wherein the probe measures the moisture content of soil near plant roots. 3. The unit of claim 1 wherein the microcontroller closes the solenoid valve when the moisture content reaches a target level. 4. The unit of claim 1 further comprising a flow meter."
+  },
+  {
+    "key": "Q1",
+    "applicantEmail": "acme@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-10T09:00:00Z",
+    "role": "Case II outcome A earlier patent (foldable solar panel)",
+    "title": "Foldable photovoltaic panel with hinged flexible segments",
+    "abstract": "A portable solar panel for camping and emergency use consists of photovoltaic segments joined by flexible hinges so that the panel folds into a compact pack and unfolds into a large collecting surface.",
+    "description": "The solar panel comprises a plurality of rectangular photovoltaic segments, flexible fabric hinges between adjacent segments, and a waterproof rear support layer. The hinges allow the segments to fold in a zigzag manner into a compact pack that fits in a rucksack. When unfolded, the segments lie in one plane and generate electricity from sunlight. A junction box collects the current and provides a USB output for charging phones. The rear layer protects the cells from abrasion.",
+    "claims": "1. A foldable solar panel comprising a plurality of photovoltaic segments, flexible hinges connecting adjacent segments, and a waterproof rear support layer, wherein the segments fold in a zigzag manner into a compact pack. 2. The panel of claim 1 wherein the hinges are made of fabric. 3. The panel of claim 1 further comprising a junction box with a USB output. 4. The panel of claim 1 wherein the segments lie in one plane when unfolded."
+  },
+  {
+    "key": "Q2",
+    "applicantEmail": "alice@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-12T09:00:00Z",
+    "role": "Case II outcome A later patent (variant of Q1)",
+    "title": "Foldable solar panel formed from photovoltaic segments joined by flexible hinges",
+    "abstract": "A portable solar panel for hiking and emergency situations has photovoltaic segments connected with flexible hinges, so the panel folds into a compact pack and unfolds into a large sunlight collecting surface.",
+    "description": "The solar panel comprises several rectangular photovoltaic segments, flexible fabric hinges between neighbouring segments, and a waterproof rear support layer. The hinges let the segments fold in a zigzag manner into a compact pack that fits in a rucksack. When unfolded, the segments lie in a single plane and produce electricity from sunlight. A junction box gathers the current and gives a USB output for charging phones. The rear layer protects the cells from abrasion. A kickstand may be attached.",
+    "claims": "1. A foldable solar panel comprising a plurality of photovoltaic segments, flexible hinges connecting neighbouring segments, and a waterproof rear support layer, wherein the segments fold in a zigzag manner into a compact pack. 2. The panel of claim 1 wherein the hinges are made of fabric. 3. The panel of claim 1 further comprising a junction box with a USB output. 4. The panel of claim 1 further comprising a kickstand."
+  },
+  {
+    "key": "Q1B",
+    "applicantEmail": "acme@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-10T09:00:00Z",
+    "role": "Case II outcome B earlier patent (battery thermal management)",
+    "title": "Liquid cooled thermal management plate for electric vehicle battery packs",
+    "abstract": "A thermal management system for lithium ion battery modules in electric vehicles circulates coolant through channels of a cold plate under the cells and adjusts pump speed according to cell temperature readings.",
+    "description": "The thermal management system comprises a cold plate with serpentine coolant channels, a coolant pump, temperature probes attached to the cells, and a control unit. The cold plate sits beneath the lithium ion cells and absorbs heat generated during fast discharge. The control unit reads the temperature probes and raises the pump speed when a cell temperature exceeds a limit, and lowers it when the cells are cool. A radiator removes heat from the circulating coolant. This keeps the cells in a safe temperature range and extends battery life.",
+    "claims": "1. A battery thermal management system comprising a cold plate having coolant channels, a coolant pump, temperature probes, and a control unit configured to increase the pump speed when a cell temperature exceeds a limit. 2. The system of claim 1 wherein the cold plate lies beneath lithium ion cells. 3. The system of claim 1 wherein the channels are serpentine. 4. The system of claim 1 further comprising a radiator that removes heat from the coolant."
+  },
+  {
+    "key": "Q2B",
+    "applicantEmail": "bob@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-12T09:00:00Z",
+    "role": "Case II outcome B later patent (variant of Q1B)",
+    "title": "Coolant circulation plate and pump control for cooling traction battery modules",
+    "abstract": "A cooling arrangement for lithium ion battery modules of electric cars pumps coolant through channels in a cold plate placed below the cells and varies the pump speed depending on measured cell temperatures.",
+    "description": "The cooling arrangement comprises a cold plate with serpentine coolant channels, a coolant pump, temperature probes fixed to the cells, and a control unit. The cold plate is located beneath the lithium ion cells and takes up heat produced during fast discharge. The control unit reads the temperature probes and increases the pump speed when a cell temperature is above a limit, and decreases it when the cells are cool. A radiator removes heat from the circulating coolant, keeping the cells within a safe temperature range and extending battery life.",
+    "claims": "1. A battery cooling arrangement comprising a cold plate having coolant channels, a coolant pump, temperature probes, and a control unit configured to increase the pump speed when a cell temperature exceeds a limit. 2. The arrangement of claim 1 wherein the cold plate lies beneath lithium ion cells. 3. The arrangement of claim 1 wherein the channels are serpentine. 4. The arrangement of claim 1 further comprising a radiator that removes heat from the coolant."
+  },
+  {
+    "key": "R1",
+    "applicantEmail": "acme@example.com",
+    "applicationType": "JOINT",
+    "coApplicants": ["Beta Labs"],
+    "filingDate": "2026-01-15T09:00:00Z",
+    "role": "Joint application demo, unrelated, normal path",
+    "title": "Edible biodegradable food packaging film made from seaweed extract",
+    "abstract": "A packaging film for snacks is produced from brown seaweed polysaccharide and glycerol, forming a transparent edible sheet that dissolves in warm liquid and decomposes in compost within weeks.",
+    "description": "Brown seaweed is washed, dried and ground into powder. The polysaccharide is extracted in hot alkaline solution, filtered and mixed with glycerol as a plasticiser. The mixture is cast on a flat tray and dried in warm air to form a thin transparent sheet. The sheet is cut and heat sealed to wrap snacks and condiments. After use the wrapper may be eaten, dissolved or composted, leaving no plastic residue.",
+    "claims": "1. A packaging film comprising seaweed polysaccharide and glycerol cast as a transparent sheet. 2. The film of claim 1 wherein the sheet is edible. 3. The film of claim 1 wherein the sheet is compostable. 4. The film of claim 1 wherein the sheet is heat sealed to form a wrapper."
+  },
+  {
+    "key": "T1",
+    "applicantEmail": "alice@example.com",
+    "applicationType": "INDIVIDUAL",
+    "filingDate": "2026-01-16T09:00:00Z",
+    "role": "Tamper test and return-for-correction test file",
+    "title": "Bicycle helmet with rear brake light activated by deceleration",
+    "abstract": "A cycling helmet carries a red light at the back that glows brighter automatically when the rider slows down, warning following traffic.",
+    "description": "The helmet comprises a hard shell, a foam liner, a red light strip fixed to the rear of the shell, and a small accelerometer circuit. The accelerometer circuit notices when the rider decelerates quickly. In that case the circuit increases the brightness of the red strip for two seconds. Cyclists using the helmet at dusk become more visible to cars and motorcycles behind them. A chin strap holds the shell firmly on the rider head.",
+    "claims": "1. A cycling helmet comprising a hard shell, a red light strip at the rear of the shell, and an accelerometer circuit that brightens the strip when the rider decelerates. 2. The helmet of claim 1 further comprising a foam liner. 3. The helmet of claim 1 wherein the strip stays bright for two seconds."
+  }
+]

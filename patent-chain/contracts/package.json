@@ -1,0 +1,17 @@
+﻿{
+  "name": "patent-chain-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PatentRegistry smart contract (Hardhat)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node --hostname 127.0.0.1 --port 8545",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "export-abi": "node scripts/export-abi.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}

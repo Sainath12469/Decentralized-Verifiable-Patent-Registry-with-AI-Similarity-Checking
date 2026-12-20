@@ -1,0 +1,15 @@
+node_modules/
+.env
+uploads/
+artifacts/
+cache/
+typechain-types/
+coverage/
+deployment.json
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+dist/
+.runtime/
+*.log

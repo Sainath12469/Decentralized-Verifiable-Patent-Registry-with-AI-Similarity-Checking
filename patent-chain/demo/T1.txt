@@ -1,0 +1,11 @@
+TITLE
+Bicycle helmet with rear brake light activated by deceleration
+
+ABSTRACT
+A cycling helmet carries a red light at the back that glows brighter automatically when the rider slows down, warning following traffic.
+
+DESCRIPTION
+The helmet comprises a hard shell, a foam liner, a red light strip fixed to the rear of the shell, and a small accelerometer circuit. The accelerometer circuit notices when the rider decelerates quickly. In that case the circuit increases the brightness of the red strip for two seconds. Cyclists using the helmet at dusk become more visible to cars and motorcycles behind them. A chin strap holds the shell firmly on the rider head.
+
+CLAIMS
+1. A cycling helmet comprising a hard shell, a red light strip at the rear of the shell, and an accelerometer circuit that brightens the strip when the rider decelerates. 2. The helmet of claim 1 further comprising a foam liner. 3. The helmet of claim 1 wherein the strip stays bright for two seconds.

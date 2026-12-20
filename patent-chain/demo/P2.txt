@@ -1,0 +1,11 @@
+TITLE
+Adaptive coil positioning for inductive wireless power transfer
+
+ABSTRACT
+A wireless power transfer pad for portable devices uses a planar induction coil and a magnetic position sensor so that the transmitting coil is moved to improve coupling and increase charging efficiency.
+
+DESCRIPTION
+The charging pad comprises a planar transmitting coil, a magnetic position sensor and a control unit. The sensor determines where the receiving coil of the portable device sits. The control unit moves the transmitting coil with a small actuator until the coupling between the coils is at its maximum. Energy is then transferred by magnetic induction to charge the battery of the device, which reduces losses due to coil misalignment. A temperature sensor may also be included.
+
+CLAIMS
+1. A wireless power transfer system comprising a planar transmitting coil, a magnetic position sensor, and a control unit configured to move the transmitting coil to maximise inductive coupling with a receiving coil. 2. The system of claim 1 wherein the position sensor detects the location of the receiving coil. 3. The system of claim 1 wherein the control unit drives an actuator to move the transmitting coil. 4. The system of claim 1 further comprising a temperature sensor.

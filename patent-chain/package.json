@@ -1,0 +1,24 @@
+{
+  "name": "patent-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decentralized & Verifiable Patent Management Framework (local blockchain prototype)",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "demo": "node scripts/demo.js",
+    "test:contracts": "node scripts/run-tests.js contracts",
+    "test:similarity": "node scripts/run-tests.js similarity",
+    "test:backend": "node scripts/run-tests.js backend",
+    "test": "node scripts/run-tests.js all",
+    "e2e": "node e2e/run-e2e.js",
+    "reset": "node scripts/reset.js",
+    "e2e:full": "node scripts/e2e-full.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "ethers": "^6.13.4",
+    "wait-on": "^8.0.1"
+  }
+}

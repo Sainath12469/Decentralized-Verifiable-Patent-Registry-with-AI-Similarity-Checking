@@ -1,0 +1,11 @@
+TITLE
+Inductive wireless charging coil with adaptive alignment
+
+ABSTRACT
+A wireless charging system for portable electronic devices uses a planar inductive coil and an alignment sensor that adjusts the transmitting coil position to maximise power transfer efficiency.
+
+DESCRIPTION
+The charging pad contains a planar transmitting coil, a magnetic alignment sensor, and a controller. The sensor detects the position of the receiving coil in the device. The controller moves the transmitting coil through a small actuator until the coupling between the two coils is maximised. Power is then transferred by magnetic induction to charge the battery of the portable device. The system reduces energy loss caused by misalignment of the coils.
+
+CLAIMS
+1. A wireless charging system comprising a planar transmitting coil, a magnetic alignment sensor, and a controller configured to move the transmitting coil to maximise inductive coupling with a receiving coil. 2. The system of claim 1 wherein the alignment sensor detects the position of the receiving coil. 3. The system of claim 1 wherein the controller drives an actuator to move the transmitting coil. 4. The system of claim 1 wherein power is transferred by magnetic induction to charge a battery of a portable device.

@@ -1,0 +1,11 @@
+TITLE
+Liquid cooled thermal management plate for electric vehicle battery packs
+
+ABSTRACT
+A thermal management system for lithium ion battery modules in electric vehicles circulates coolant through channels of a cold plate under the cells and adjusts pump speed according to cell temperature readings.
+
+DESCRIPTION
+The thermal management system comprises a cold plate with serpentine coolant channels, a coolant pump, temperature probes attached to the cells, and a control unit. The cold plate sits beneath the lithium ion cells and absorbs heat generated during fast discharge. The control unit reads the temperature probes and raises the pump speed when a cell temperature exceeds a limit, and lowers it when the cells are cool. A radiator removes heat from the circulating coolant. This keeps the cells in a safe temperature range and extends battery life.
+
+CLAIMS
+1. A battery thermal management system comprising a cold plate having coolant channels, a coolant pump, temperature probes, and a control unit configured to increase the pump speed when a cell temperature exceeds a limit. 2. The system of claim 1 wherein the cold plate lies beneath lithium ion cells. 3. The system of claim 1 wherein the channels are serpentine. 4. The system of claim 1 further comprising a radiator that removes heat from the coolant.

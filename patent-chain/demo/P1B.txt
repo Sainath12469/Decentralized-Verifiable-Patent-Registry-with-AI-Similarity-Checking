@@ -1,0 +1,11 @@
+TITLE
+Soil moisture based smart irrigation controller with rain forecast input
+
+ABSTRACT
+An irrigation controller for gardens and farms uses a buried soil moisture probe and a rain forecast input to open a solenoid valve only when the soil is dry and no rain is expected, which saves water.
+
+DESCRIPTION
+The irrigation controller comprises a soil moisture probe, a rain forecast module, a solenoid valve and a microcontroller. The probe measures the moisture content of the soil near plant roots. The microcontroller compares the moisture content with a stored dryness threshold and queries the rain forecast module. When the soil is dry and no rain is predicted, the microcontroller opens the solenoid valve so that sprinkler pipes deliver irrigation to the crop. The valve closes when the moisture content reaches a target level. This arrangement reduces wasted irrigation and keeps crops healthy.
+
+CLAIMS
+1. An irrigation controller comprising a soil moisture probe, a rain forecast module, a solenoid valve, and a microcontroller configured to open the solenoid valve when the soil moisture content is below a threshold and no rain is forecast. 2. The controller of claim 1 wherein the probe measures the moisture content of soil near plant roots. 3. The controller of claim 1 wherein the microcontroller closes the solenoid valve when the moisture content reaches a target level. 4. The controller of claim 1 wherein sprinkler pipes deliver irrigation after the valve opens.

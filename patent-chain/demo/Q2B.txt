@@ -1,0 +1,11 @@
+TITLE
+Coolant circulation plate and pump control for cooling traction battery modules
+
+ABSTRACT
+A cooling arrangement for lithium ion battery modules of electric cars pumps coolant through channels in a cold plate placed below the cells and varies the pump speed depending on measured cell temperatures.
+
+DESCRIPTION
+The cooling arrangement comprises a cold plate with serpentine coolant channels, a coolant pump, temperature probes fixed to the cells, and a control unit. The cold plate is located beneath the lithium ion cells and takes up heat produced during fast discharge. The control unit reads the temperature probes and increases the pump speed when a cell temperature is above a limit, and decreases it when the cells are cool. A radiator removes heat from the circulating coolant, keeping the cells within a safe temperature range and extending battery life.
+
+CLAIMS
+1. A battery cooling arrangement comprising a cold plate having coolant channels, a coolant pump, temperature probes, and a control unit configured to increase the pump speed when a cell temperature exceeds a limit. 2. The arrangement of claim 1 wherein the cold plate lies beneath lithium ion cells. 3. The arrangement of claim 1 wherein the channels are serpentine. 4. The arrangement of claim 1 further comprising a radiator that removes heat from the coolant.
